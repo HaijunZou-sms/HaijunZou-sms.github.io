@@ -42,6 +42,9 @@ ninja.data = [{
           section: "News",},{id: "news-new-preprint-learning-to-solve-the-quadratic-assignment-problem-with-warm-started-mcmc-finetuning",
           title: 'New preprint - “Learning to Solve the Quadratic Assignment Problem with Warm-Started MCMC...',
           description: "",
+          section: "News",},{id: "news-new-paper-accepted-to-aaai-2027-local-correction-mitigates-neural-constructive-suboptimality-in-flexible-job-shop-scheduling",
+          title: 'New paper accepted to AAAI 2027 - “Local Correction Mitigates Neural Constructive Suboptimality...',
+          description: "",
           section: "News",},{
         id: 'social-email',
         title: 'email',
